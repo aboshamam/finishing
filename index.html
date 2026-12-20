@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عَتَبة — تشطيبات وديكور | نموذج تصميم</title>
+<meta name="description" content="نموذج تصميم لموقع شركة تشطيبات وديكور. أسماء وأرقام وعناوين وصور خيالية.">
+<meta name="theme-color" content="#e9e2d5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d4f4a'/%3E%3Ctext x='16' y='23' font-family='serif' font-size='19' fill='%23e9e2d5' text-anchor='middle'%3E%D8%B9%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Amiri';src:url('assets/fonts/amiri-700-arabic.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFF;}
+@font-face{font-family:'Amiri';src:url('assets/fonts/amiri-700-latin.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215;}
+@font-face{font-family:'PlexAr';src:url('assets/fonts/ibmplexsansarabic-400-arabic.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;}
+@font-face{font-family:'PlexAr';src:url('assets/fonts/ibmplexsansarabic-400-latin.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC;}
+@font-face{font-family:'PlexAr';src:url('assets/fonts/ibmplexsansarabic-600-arabic.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;}
+@font-face{font-family:'PlexAr';src:url('assets/fonts/ibmplexsansarabic-600-latin.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC;}
+
+:root{
+  --sand:#e9e2d5;
+  --sand-2:#dfd6c6;
+  --ink:#17181a;
+  --ink-soft:#3a3c3d;
+  --teal:#1d4f4a;
+  --grey:#6b665c;
+  --line:rgba(23,24,26,.16);
+  --line-soft:rgba(23,24,26,.09);
+  --line-dark:rgba(233,226,213,.18);
+  --display:'Amiri',Georgia,serif;
+  --text:'PlexAr','Helvetica Neue',Arial,sans-serif;
+  --pad:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.shell{width:100%;max-width:1440px;margin-inline:auto;padding-inline:var(--pad)}
+.sample{background:var(--ink);color:rgba(233,226,213,.72);font-size:11px;letter-spacing:.12em;text-align:center;padding:9px 16px;text-transform:uppercase}
+html[lang='en'] .sample{letter-spacing:.14em}
+
+/* ---------- nav ---------- */
+.top{position:relative;z-index:20;background:var(--sand);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,40px);padding-block:16px}
+.brand{font-family:var(--display);font-size:27px;font-weight:700;line-height:1;letter-spacing:-.01em;white-space:nowrap}
+.brand span{display:block;margin-top:5px;font-family:var(--text);font-size:10.5px;font-weight:400;letter-spacing:.1em;color:var(--grey);text-transform:uppercase}
+.links{display:flex;align-items:center;gap:clamp(14px,2vw,30px);margin-inline-start:auto;font-size:13.5px}
+.links a{padding-block:4px;border-bottom:1px solid transparent}
+.links a:hover{border-bottom-color:var(--ink)}
+.lang{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:11.5px;letter-spacing:.04em}
+.lang button{background:none;border:0;padding:6px 11px;cursor:pointer;color:var(--grey)}
+.lang button[aria-pressed='true']{background:var(--ink);color:var(--sand)}
+.nav .cta{font-size:13px;padding:11px 18px;background:var(--teal);color:var(--sand);white-space:nowrap}
+.nav .cta:hover{background:var(--ink)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;font-size:14px;font-weight:600;border:1px solid var(--ink);background:var(--ink);color:var(--sand);cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{background:var(--teal);border-color:var(--teal);color:var(--sand)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--sand);border-color:var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);align-items:stretch;background:var(--sand);border-bottom:1px solid var(--line)}
+.hero-copy{padding:clamp(28px,4.4vw,72px) var(--pad) clamp(30px,4vw,60px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.kicker{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 22px}
+.kicker::after{content:'';width:44px;height:1px;background:var(--teal);opacity:.5}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6.2vw,92px);line-height:.98;letter-spacing:-.015em;margin:0 0 24px}
+h1 em{font-style:normal;color:var(--teal)}
+.lede{font-size:clamp(15px,1.35vw,18px);line-height:1.72;color:var(--ink-soft);max-width:34ch;margin:0 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:12.5px;color:var(--grey);border-top:1px solid var(--line-soft);padding-top:18px}
+.hero-meta b{color:var(--ink);font-weight:600}
+.hero-fig{margin:0;position:relative;min-height:clamp(320px,52vw,660px);overflow:hidden}
+.hero-fig img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero-fig figcaption{position:absolute;inset-inline-start:0;bottom:0;margin:0;padding:10px 16px;background:rgba(23,24,26,.62);color:rgba(233,226,213,.9);font-size:11px;letter-spacing:.04em}
+
+/* ---------- strip ---------- */
+.strip{border-bottom:1px solid var(--line);background:var(--sand-2)}
+.strip-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip-item{padding:22px 18px;border-inline-start:1px solid var(--line)}
+.strip-item:first-child{border-inline-start:0;padding-inline-start:0}
+.strip-item b{display:block;font-family:var(--display);font-size:clamp(20px,2.6vw,30px);line-height:1.1}
+.strip-item span{display:block;margin-top:7px;font-size:12px;color:var(--grey)}
+
+/* ---------- section head ---------- */
+.band{padding-block:clamp(52px,7vw,104px)}
+.label{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 18px}
+.label::after{content:'';width:44px;height:1px;background:var(--teal);opacity:.5}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(29px,3.9vw,54px);line-height:1.08;letter-spacing:-.01em;margin:0 0 18px;max-width:26ch}
+.sub{font-size:clamp(14.5px,1.25vw,17px);line-height:1.75;color:var(--ink-soft);max-width:56ch;margin:0}
+
+/* ---------- projects ---------- */
+.projects{border-top:1px solid var(--line)}
+.proj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;padding-block:clamp(30px,4vw,58px);border-bottom:1px solid var(--line-soft)}
+.proj:first-of-type{border-top:1px solid var(--line);margin-top:clamp(26px,4vw,48px)}
+.proj-fig{margin:0;position:relative;overflow:hidden;background:var(--sand-2)}
+.proj-fig img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.proj-num{position:absolute;inset-inline-start:0;top:0;background:var(--sand);color:var(--teal);font-family:var(--display);font-size:clamp(22px,2.6vw,34px);line-height:1;padding:10px 16px 12px}
+.proj-body{min-width:0}
+.proj h3{font-family:var(--display);font-weight:700;font-size:clamp(24px,2.9vw,40px);line-height:1.12;margin:0 0 10px}
+.proj-loc{font-size:13px;color:var(--grey);margin:0 0 18px}
+.proj-scope{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.proj-scope li{font-size:12px;padding:5px 11px;border:1px solid var(--line);color:var(--ink-soft)}
+.proj-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding-top:14px;gap:12px}
+.proj-meta div{font-size:12.5px;color:var(--grey)}
+.proj-meta b{display:block;font-family:var(--display);font-size:clamp(17px,1.9vw,24px);color:var(--ink);line-height:1.2;margin-top:4px}
+.proj:nth-of-type(even){direction:rtl}
+.proj.flip .proj-fig{order:2}
+
+/* ---------- materials ---------- */
+.materials{background:var(--ink);color:var(--sand)}
+.materials .label{color:#8fb6ac}
+.materials .label::after{background:#8fb6ac}
+.materials h2{color:var(--sand)}
+.materials .sub{color:rgba(233,226,213,.68)}
+.swatches{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);margin-top:clamp(28px,4vw,46px)}
+.swatch{background:var(--ink);padding:0 0 18px}
+.swatch i{display:block;height:clamp(70px,9vw,120px);margin-bottom:14px}
+.swatch b{display:block;font-family:var(--display);font-size:clamp(15px,1.5vw,19px);padding-inline:14px;line-height:1.3}
+.swatch span{display:block;margin-top:5px;padding-inline:14px;font-size:11.5px;color:rgba(233,226,213,.55)}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin-top:clamp(28px,4vw,46px)}
+.step{background:var(--sand);padding:clamp(20px,2.4vw,30px) clamp(16px,2vw,24px)}
+.step b{display:block;font-family:var(--display);font-size:clamp(26px,3vw,38px);color:var(--teal);line-height:1;margin-bottom:14px}
+.step h3{font-family:var(--display);font-weight:700;font-size:clamp(18px,2vw,24px);margin:0 0 8px;line-height:1.2}
+.step p{margin:0;font-size:13px;line-height:1.7;color:var(--ink-soft)}
+
+/* ---------- quote ---------- */
+.quote{border-top:1px solid var(--line)}
+.quote-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,5vw,80px);align-items:start}
+.facts{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px}
+.facts li span{color:var(--grey)}
+.facts li b{font-weight:600}
+.phone{font-family:var(--display);font-size:clamp(26px,3.2vw,40px);line-height:1.2;margin:26px 0 6px}
+.phone a{border-bottom:1px solid var(--line)}
+.note{font-size:12.5px;color:var(--grey);margin:0}
+form{background:var(--sand-2);border:1px solid var(--line);padding:clamp(20px,3vw,34px)}
+.form-title{font-family:var(--display);font-size:clamp(20px,2.2vw,27px);font-weight:700;margin:0 0 20px}
+.field{display:block;margin-bottom:16px}
+.field span{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);padding:8px 0 10px;font-family:inherit;font-size:15px;color:var(--ink);border-radius:0;direction:rtl;text-align:right}
+html[lang='en'] .field input,html[lang='en'] .field select,html[lang='en'] .field textarea{direction:ltr;text-align:left}
+.field input[type='tel']{direction:ltr;text-align:right}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-bottom-color:var(--teal)}
+.field textarea{resize:vertical;min-height:64px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%;margin-top:8px}
+.form-note{margin:14px 0 0;font-size:12.5px;color:var(--teal);border-top:1px solid var(--line);padding-top:12px}
+.form-note[hidden]{display:none}
+
+/* ---------- faq ---------- */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq details:first-of-type{border-top:1px solid var(--line);margin-top:clamp(22px,3vw,34px)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;cursor:pointer;font-size:clamp(15px,1.5vw,18px);font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-family:var(--text);font-size:20px;color:var(--teal);line-height:1}
+.faq details[open] summary::after{content:'–'}
+.faq p{margin:0 0 20px;font-size:14px;line-height:1.75;color:var(--ink-soft);max-width:70ch}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:rgba(233,226,213,.72);padding-block:clamp(34px,4vw,56px)}
+.foot{display:flex;flex-wrap:wrap;gap:26px 48px;justify-content:space-between;align-items:flex-start}
+.foot-brand{font-family:var(--display);font-size:26px;color:var(--sand);line-height:1.2}
+.foot-brand span{display:block;margin-top:8px;font-family:var(--text);font-size:11.5px;color:rgba(233,226,213,.55);letter-spacing:.06em}
+.foot-cols{display:flex;flex-wrap:wrap;gap:26px 48px;font-size:13px}
+.foot-cols a{border-bottom:1px solid transparent}
+.foot-cols a:hover{border-bottom-color:rgba(233,226,213,.6)}
+.foot-end{display:flex;flex-direction:column;gap:6px;font-size:11.5px;color:rgba(233,226,213,.5);max-width:34ch}
+.foot-rule{border-top:1px solid var(--line-dark);margin-top:clamp(26px,3vw,40px);padding-top:16px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:11.5px;color:rgba(233,226,213,.5)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr}
+  .hero-fig{min-height:56vw;order:-1}
+  .hero-copy{padding-block:30px 34px}
+  .lede{max-width:100%}
+  .links{display:none}
+  .nav{gap:12px;justify-content:space-between}
+  .nav .cta{padding:10px 14px;font-size:12px}
+  .quote-in{grid-template-columns:1fr}
+  .proj{grid-template-columns:1fr}
+  .proj.flip .proj-fig{order:0}
+  h2{max-width:100%}
+}
+@media (max-width:620px){
+  .strip-in{grid-template-columns:1fr}
+  .strip-item{border-inline-start:0;border-top:1px solid var(--line);padding-inline:0}
+  .strip-item:first-child{border-top:0}
+  .swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .proj-meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row2{grid-template-columns:1fr}
+  .nav .brand{font-size:23px}
+}
+</style>
+</head>
+<body>
+
+<div class="sample" data-en="Design sample · fictional names, numbers and images">نموذج تصميم · أسماء وأرقام وصور خيالية</div>
+
+<header class="top">
+  <div class="shell nav">
+    <a class="brand" href="#top">عَتَبة<span data-en="Fit-out and interiors">تشطيبات وديكور</span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#projects" data-en="Projects">المشاريع</a>
+      <a href="#materials" data-en="Materials">المواد</a>
+      <a href="#process" data-en="How we work">طريقة الشغل</a>
+      <a href="#quote" data-en="Quote">عرض سعر</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="cta" href="#quote" data-en="Free visit">معاينة مجانية</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="kicker" data-en="Fit-out · Cairo and Alexandria">تشطيبات · القاهرة والإسكندرية</p>
+    <h1><span data-en="We hand over">بنسلّم</span> <em data-en="the flat">الشقة</em><br><span data-en="finished, on a date.">خالصة، وفي ميعاد.</span></h1>
+    <p class="lede" data-en="One crew for the plaster, the tiles, the paint and the carpentry. A written price with quantities before the first hammer, a site engineer on the job, and a two-year guarantee on the work.">طاقم واحد للمحارة والسيراميك والدهان والنجارة. سعر مكتوب بالبنود والكميات قبل أول شاكوش، ومهندس مقيم على الشغل، وضمان سنتين على التنفيذ.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#quote" data-en="Request a quote">اطلب عرض سعر</a>
+      <a class="btn btn-line" href="#projects" data-en="See the projects">شوف المشاريع</a>
+    </div>
+    <div class="hero-meta">
+      <span><b data-en="11 years">11 سنة</b> <span data-en="on the same street">في نفس الشارع</span></span>
+      <span><b data-en="240 flats">240 شقة</b> <span data-en="handed over">اتسلّمت</span></span>
+      <span><b data-en="2-year guarantee">ضمان سنتين</b> <span data-en="on the work">على الشغل</span></span>
+    </div>
+  </div>
+  <figure class="hero-fig">
+    <img src="assets/hero.jpg" width="2000" height="1333" alt="شقة بعد التشطيب، صالة طويلة بضوء طبيعي" data-en-alt="A finished flat, a long living room in daylight">
+    <figcaption data-en="A flat in Maadi, handed over in 2025. Illustrative image.">شقة في المعادي، اتسلّمت 2025. صورة توضيحية.</figcaption>
+  </figure>
+</section>
+
+<section class="strip">
+  <div class="shell strip-in">
+    <div class="strip-item"><b data-en="9 weeks">9 أسابيع</b><span data-en="average for a 150 m² flat">متوسط شقة 150 م²</span></div>
+    <div class="strip-item"><b data-en="Written price">سعر مكتوب</b><span data-en="item by item, no surprises">بند بند، من غير مفاجآت</span></div>
+    <div class="strip-item"><b data-en="1 engineer">مهندس واحد</b><span data-en="the same one from visit to keys">من المعاينة لحد التسليم</span></div>
+  </div>
+</section>
+
+<section class="band projects" id="projects">
+  <div class="shell">
+    <p class="label" data-en="Projects">المشاريع</p>
+    <h2 data-en="Four flats, and how long each took">أربع شقق، ووقت كل واحدة</h2>
+    <p class="sub" data-en="Every project below was handed over on the date written in the contract. The areas and durations are real for this workshop; the names are not.">كل مشروع تحت اتسلّم في الميعاد اللي في العقد. المساحات والمدد حقيقية على شغل الورشة، والأسماء مش حقيقية.</p>
+
+    <article class="proj">
+      <figure class="proj-fig">
+        <span class="proj-num">01</span>
+        <img src="assets/p1.jpg" width="1400" height="1867" alt="صالة شقة في الزمالك بعد التشطيب" data-en-alt="A living room in Zamalek after the fit-out">
+      </figure>
+      <div class="proj-body">
+        <h3 data-en="A flat in Zamalek">شقة في الزمالك</h3>
+        <p class="proj-loc" data-en="Ground floor, 165 m²">دور أرضي، 165 م²</p>
+        <ul class="proj-scope">
+          <li data-en="Oak parquet">باركيه بلوط</li>
+          <li data-en="Kitchen marble">رخام مطبخ</li>
+          <li data-en="Matte paint">دهان مطفي</li>
+          <li data-en="Doors and wardrobes">أبواب ودواليب</li>
+        </ul>
+        <div class="proj-meta">
+          <div><span data-en="Duration">المدة</span><b data-en="9 weeks">9 أسابيع</b></div>
+          <div><span data-en="Crew">الطاقم</span><b data-en="6 people">6 أفراد</b></div>
+          <div><span data-en="Handover">التسليم</span><b data-en="On the date">في الميعاد</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj flip">
+      <figure class="proj-fig">
+        <span class="proj-num">02</span>
+        <img src="assets/p2.jpg" width="1600" height="1067" alt="صالة بيضاء بسيطة في فيلا بالشيخ زايد" data-en-alt="A plain white living room in a Sheikh Zayed villa">
+      </figure>
+      <div class="proj-body">
+        <h3 data-en="A villa in Sheikh Zayed">فيلا في الشيخ زايد</h3>
+        <p class="proj-loc" data-en="Two floors, 320 m²">دورين، 320 م²</p>
+        <ul class="proj-scope">
+          <li data-en="Full rewiring">كهربا جديدة</li>
+          <li data-en="Plumbing">سباكة</li>
+          <li data-en="Gypsum ceilings">أسقف جبس</li>
+          <li data-en="Staircase">سلم داخلي</li>
+        </ul>
+        <div class="proj-meta">
+          <div><span data-en="Duration">المدة</span><b data-en="14 weeks">14 أسبوع</b></div>
+          <div><span data-en="Crew">الطاقم</span><b data-en="11 people">11 فرد</b></div>
+          <div><span data-en="Handover">التسليم</span><b data-en="Two days late">متأخر يومين</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <figure class="proj-fig">
+        <span class="proj-num">03</span>
+        <img src="assets/p3.jpg" width="1600" height="1067" alt="مطبخ وركن معيشة داكن في المعادي" data-en-alt="A dark kitchen and living corner in Maadi">
+      </figure>
+      <div class="proj-body">
+        <h3 data-en="A kitchen and a desk in Maadi">مطبخ ومكتب في المعادي</h3>
+        <p class="proj-loc" data-en="One room, 48 m²">أوضة واحدة، 48 م²</p>
+        <ul class="proj-scope">
+          <li data-en="Kitchen units">دواليب مطبخ</li>
+          <li data-en="Worktop">سطح عمل</li>
+          <li data-en="Lighting">إضاءة</li>
+          <li data-en="Built-in desk">مكتب مبني</li>
+        </ul>
+        <div class="proj-meta">
+          <div><span data-en="Duration">المدة</span><b data-en="4 weeks">4 أسابيع</b></div>
+          <div><span data-en="Crew">الطاقم</span><b data-en="3 people">3 أفراد</b></div>
+          <div><span data-en="Handover">التسليم</span><b data-en="On the date">في الميعاد</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj flip">
+      <figure class="proj-fig">
+        <span class="proj-num">04</span>
+        <img src="assets/p4.jpg" width="1600" height="1067" alt="صالة بكنبة صفراء وسلالم خشب في سموحة" data-en-alt="A living room with a yellow sofa and a wood stair in Smouha">
+      </figure>
+      <div class="proj-body">
+        <h3 data-en="A flat in Smouha">شقة في سموحة</h3>
+        <p class="proj-loc" data-en="Third floor, 140 m²">الدور الثالث، 140 م²</p>
+        <ul class="proj-scope">
+          <li data-en="Old plaster removed">تكشيط المحارة</li>
+          <li data-en="New tiles">سيراميك جديد</li>
+          <li data-en="Paint">دهان</li>
+          <li data-en="Stair rail">درابزين</li>
+        </ul>
+        <div class="proj-meta">
+          <div><span data-en="Duration">المدة</span><b data-en="8 weeks">8 أسابيع</b></div>
+          <div><span data-en="Crew">الطاقم</span><b data-en="5 people">5 أفراد</b></div>
+          <div><span data-en="Handover">التسليم</span><b data-en="On the date">في الميعاد</b></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band materials" id="materials">
+  <div class="shell">
+    <p class="label" data-en="Materials">المواد</p>
+    <h2 data-en="Six materials, and where each one comes from">ست مواد، ومصدر كل واحدة</h2>
+    <p class="sub" data-en="Nothing goes into a flat that we would not put in our own. The supplier and the batch are written on the quote, so you can check the price of the material yourself.">مفيش حاجة بتدخل شقة إلا لو كنا هنحطها في بيتنا. المورد والدفعة مكتوبين في عرض السعر، عشان تقدر تشوف سعر المادة بنفسك.</p>
+    <div class="swatches">
+      <div class="swatch"><i style="background:#b98d5c"></i><b data-en="Oak parquet">باركيه بلوط</b><span data-en="Natural, 12 mm">طبيعي، 12 مم</span></div>
+      <div class="swatch"><i style="background:#dcd8d0"></i><b data-en="Carrara marble">رخام كرارة</b><span data-en="Polished, 2 cm">مصقول، 2 سم</span></div>
+      <div class="swatch"><i style="background:#2b2b2c"></i><b data-en="Matte granite">جرانيت مطفي</b><span data-en="Kitchen tops">أسطح مطابخ</span></div>
+      <div class="swatch"><i style="background:#e7e2d6"></i><b data-en="Matte paint">دهان مطفي</b><span data-en="Washable">قابل للغسل</span></div>
+      <div class="swatch"><i style="background:#4a4a4c"></i><b data-en="Black aluminium">ألومنيوم أسود</b><span data-en="Windows and doors">شبابيك وأبواب</span></div>
+      <div class="swatch"><i style="background:#8e8577"></i><b data-en="Matte ceramic">سيراميك مطفي</b><span data-en="Floors and walls">أرضيات وحوائط</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band process" id="process">
+  <div class="shell">
+    <p class="label" data-en="How we work">طريقة الشغل</p>
+    <h2 data-en="Four steps, and you know where you are in them">أربع خطوات، وبتعرف إنت في أنهي واحدة</h2>
+    <p class="sub" data-en="The visit and the quote are free and put no obligation on you. Nothing is ordered and no wall is opened before you sign the price.">المعاينة وعرض السعر مجانًا ومن غير أي التزام. مفيش حاجة بتتطلب ولا حيطة بتتفتح قبل ما تمضي على السعر.</p>
+    <div class="steps">
+      <div class="step"><b>01</b><h3 data-en="Visit and measure">معاينة وقياس</h3><p data-en="We come to the flat, measure every room, and photograph what is under the tiles.">بنجي الشقة، ونقيس كل أوضة، ونصوّر اللي تحت السيراميك.</p></div>
+      <div class="step"><b>02</b><h3 data-en="Written quote">عرض سعر مكتوب</h3><p data-en="Item by item with quantities and material names, and the date we finish.">بند بند بالكميات وأسماء المواد، والميعاد اللي بنخلص فيه.</p></div>
+      <div class="step"><b>03</b><h3 data-en="Work in stages">تنفيذ بمراحل</h3><p data-en="Each stage is paid when it is finished and you have seen it. The engineer is on site daily.">كل مرحلة بتتدفع لما تخلص وتشوفها. المهندس موجود في الموقع يوميًا.</p></div>
+      <div class="step"><b>04</b><h3 data-en="Handover and guarantee">تسليم وضمان</h3><p data-en="A walk-through room by room, a list of what we fix, then a two-year guarantee.">لفة أوضة أوضة، وقايمة باللي بنصلحه، وبعدها ضمان سنتين.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band quote" id="quote">
+  <div class="shell quote-in">
+    <div>
+      <p class="label" data-en="Quote">عرض سعر</p>
+      <h2 data-en="Tell us the flat and the area">قوللنا الشقة والمساحة</h2>
+      <p class="sub" data-en="A full fit-out for a flat of 100 m² starts around 250,000 EGP for labour and standard materials. The visit is free and the quote comes within three days.">التشطيب الكامل لشقة 100 م² يبدأ من حوالي 250,000 ج.م للمصنعية والمواد العادية. المعاينة مجانية وعرض السعر بيوصلك في تلات أيام.</p>
+      <ul class="facts">
+        <li><span data-en="Workshop">الورشة</span><b data-en="12 El-Warsha Street, Mohandessin">12 شارع الورشة، المهندسين</b></li>
+        <li><span data-en="Hours">المواعيد</span><b data-en="Saturday to Thursday, 9 am to 6 pm">السبت للخميس، 9 ص لـ 6 م</b></li>
+        <li><span data-en="Visit">المعاينة</span><b data-en="Free, within Cairo and Alexandria">مجانًا، داخل القاهرة والإسكندرية</b></li>
+      </ul>
+      <p class="phone"><a href="tel:01550000000"><span dir="ltr" style="unicode-bidi:isolate">0155 000 0000</span></a></p>
+      <p class="note" data-en="A sample number for this design. No real workshop answers it.">رقم خيالي في نموذج التصميم. مفيش ورشة حقيقية بترد عليه.</p>
+    </div>
+
+    <form id="quote-form" novalidate>
+      <p class="form-title" data-en="Request a visit">اطلب معاينة</p>
+      <label class="field"><span data-en="Name">الاسم</span><input type="text" name="name" placeholder="الاسم بالكامل" data-en-placeholder="Full name" autocomplete="name"></label>
+      <label class="field"><span data-en="Mobile">الموبايل</span><input type="tel" name="phone" placeholder="01xxxxxxxxx" data-en-placeholder="01xxxxxxxxx" autocomplete="tel"></label>
+      <div class="row2">
+        <label class="field"><span data-en="Place">المكان</span>
+          <select name="type">
+            <option data-en="Flat">شقة</option>
+            <option data-en="Villa">فيلا</option>
+            <option data-en="Shop">محل</option>
+            <option data-en="Office">مكتب</option>
+          </select>
+        </label>
+        <label class="field"><span data-en="Area (m²)">المساحة (م²)</span><input type="text" name="area" inputmode="numeric" placeholder="120" data-en-placeholder="120"></label>
+      </div>
+      <label class="field"><span data-en="What needs doing">إيه اللي محتاج شغل</span><textarea name="note" rows="2" placeholder="تشطيب كامل، أو مطبخ بس، أو دهان وسيراميك" data-en-placeholder="Full fit-out, kitchen only, or paint and tiles"></textarea></label>
+      <button class="btn" type="submit" data-en="Send the request">ابعت الطلب</button>
+      <p class="form-note" id="form-note" hidden data-en="This is a design sample. Nothing was sent and nothing was saved.">ده نموذج تصميم. مفيش حاجة اتبعتت ومفيش حاجة اتسجلت.</p>
+    </form>
+  </div>
+</section>
+
+<section class="band faq">
+  <div class="shell">
+    <p class="label" data-en="Questions">أسئلة</p>
+    <h2 data-en="What people ask before they sign">اللي بيتسأل قبل ما يمضي</h2>
+    <details>
+      <summary data-en="Is the price in the quote final?">السعر اللي في العرض نهائي؟</summary>
+      <p data-en="Yes, for the quantities written in it. If a wall turns out to be hiding something, we stop, photograph it, and send you a separate price for that piece before touching it.">أيوه، على الكميات المكتوبة فيه. لو حيطة طلع تحتها حاجة، بنقف ونصوّرها ونبعتلك سعر منفصل للحتة دي قبل ما نلمسها.</p>
+    </details>
+    <details>
+      <summary data-en="How long does a flat take?">الشقة بتاخد قد إيه؟</summary>
+      <p data-en="Nine weeks for a flat of about 150 m², from the day the site is handed to us. A kitchen alone is three to four weeks. The date goes in the contract, and we have been late twice in eleven years.">9 أسابيع لشقة حوالي 150 م²، من يوم استلام الموقع. المطبخ لوحده 3 لـ 4 أسابيع. الميعاد بيتكتب في العقد، واتأخرنا مرتين في 11 سنة.</p>
+    </details>
+    <details>
+      <summary data-en="Do you buy the materials or do I?">إنتوا بتشتروا المواد ولا أنا؟</summary>
+      <p data-en="Either. If we buy, the supplier invoice comes with the quote and you pay the same price we pay. If you buy, we give you the list and the quantities and check the delivery.">أي حاجة. لو إحنا بنشتري، فاتورة المورد بتيجي مع العرض وبتدفع نفس السعر اللي إحنا بندفعه. ولو إنت بتشتري، بنبعتلك القايمة والكميات ونستلم ونراجع.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="shell">
+    <div class="foot">
+      <div class="foot-brand">عَتَبة<span data-en="Fit-out and interiors · Cairo">تشطيبات وديكور · القاهرة</span></div>
+      <div class="foot-cols">
+        <a href="#projects" data-en="Projects">المشاريع</a>
+        <a href="#materials" data-en="Materials">المواد</a>
+        <a href="#process" data-en="How we work">طريقة الشغل</a>
+        <a href="#quote" data-en="Quote">عرض سعر</a>
+      </div>
+      <div class="foot-end">
+        <span data-en="12 El-Warsha Street, Mohandessin, Giza">12 شارع الورشة، المهندسين، الجيزة</span>
+        <span dir="ltr" style="unicode-bidi:isolate">0155 000 0000</span>
+      </div>
+    </div>
+    <div class="foot-rule">
+      <span data-en="Design sample. Fictional workshop, names, numbers and images.">نموذج تصميم. ورشة وأسماء وأرقام وصور خيالية.</span>
+      <span data-en="No cookies, no tracking, no external requests.">مفيش كوكيز، مفيش تتبع، مفيش طلبات خارجية.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// عَتَبة — language toggle and sample form. No dependencies.
+(function () {
+    'use strict';
+
+    var titles = {
+        ar: 'عَتَبة — تشطيبات وديكور | نموذج تصميم',
+        en: 'Ataba — fit-out and interiors | design sample'
+    };
+    var descriptions = {
+        ar: 'نموذج تصميم لموقع شركة تشطيبات وديكور. أسماء وأرقام وعناوين وصور خيالية.',
+        en: 'A design sample for a fit-out and interiors workshop. Fictional names, numbers and images.'
+    };
+
+    var texts = [].slice.call(document.querySelectorAll('[data-en]')).map(function (el) {
+        return { el: el, ar: el.textContent };
+    });
+    var alts = [].slice.call(document.querySelectorAll('[data-en-alt]')).map(function (el) {
+        return { el: el, ar: el.getAttribute('alt') || '' };
+    });
+    var placeholders = [].slice.call(document.querySelectorAll('[data-en-placeholder]')).map(function (el) {
+        return { el: el, ar: el.getAttribute('placeholder') || '' };
+    });
+
+    function applyLang(lang) {
+        var arabic = lang !== 'en';
+        document.documentElement.lang = arabic ? 'ar' : 'en';
+        document.documentElement.dir = arabic ? 'rtl' : 'ltr';
+        document.title = titles[arabic ? 'ar' : 'en'];
+        var meta = document.querySelector('meta[name="description"]');
+        if (meta) meta.setAttribute('content', descriptions[arabic ? 'ar' : 'en']);
+        texts.forEach(function (entry) {
+            entry.el.textContent = arabic ? entry.ar : entry.el.getAttribute('data-en');
+        });
+        alts.forEach(function (entry) {
+            entry.el.setAttribute('alt', arabic ? entry.ar : entry.el.getAttribute('data-en-alt'));
+        });
+        placeholders.forEach(function (entry) {
+            entry.el.setAttribute('placeholder', arabic ? entry.ar : entry.el.getAttribute('data-en-placeholder'));
+        });
+        [].forEach.call(document.querySelectorAll('.lang button'), function (button) {
+            button.setAttribute('aria-pressed', String(button.getAttribute('data-lang') === (arabic ? 'ar' : 'en')));
+        });
+    }
+
+    [].forEach.call(document.querySelectorAll('.lang button'), function (button) {
+        button.addEventListener('click', function () {
+            applyLang(button.getAttribute('data-lang'));
+        });
+    });
+
+    var form = document.getElementById('quote-form');
+    if (form) {
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            var note = document.getElementById('form-note');
+            if (note) note.hidden = false;
+        });
+    }
+
+    var targets = [].slice.call(document.querySelectorAll('.band, .proj, .step, .swatch, .hero-copy'));
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce && 'IntersectionObserver' in window) {
+        targets.forEach(function (el) { el.classList.add('reveal'); });
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+        targets.forEach(function (el) { io.observe(el); });
+    }
+})();
+</script>
+</body>
+</html>
